@@ -1,0 +1,16 @@
+[project]
+name = "advanced-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "firecrawl-py>=4.9.0",
+    "langchain>=1.1.0",
+    "langchain-groq>=1.1.0",
+    "langchain-openai>=1.1.0",
+    "langgraph>=1.0.4",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "readme-md>=2018.11.23",
+]
